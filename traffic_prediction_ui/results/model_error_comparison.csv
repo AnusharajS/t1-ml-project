@@ -1,0 +1,33 @@
+Model,Category,MAE
+Persistence,Off-peak,22.361291885375977
+Persistence,Peak,31.24238395690918
+Persistence,Weekday,25.512508392333984
+Persistence,Weekend,21.922475814819336
+Decision Tree,Off-peak,24.312014379029396
+Decision Tree,Peak,35.23697256056173
+Decision Tree,Weekday,28.091408235320355
+Decision Tree,Weekend,24.09565413046285
+Random Forest,Off-peak,18.29714618988286
+Random Forest,Peak,26.676529348991295
+Random Forest,Weekday,21.29611619786066
+Random Forest,Weekend,17.79721374361309
+Gradient Boosting,Off-peak,19.37646496214282
+Gradient Boosting,Peak,27.96731942143327
+Gradient Boosting,Weekday,22.474569444586617
+Gradient Boosting,Weekend,18.785751741192673
+Hist Gradient Boosting,Off-peak,18.2544557081776
+Hist Gradient Boosting,Peak,26.364673595502957
+Hist Gradient Boosting,Weekday,21.26131594907148
+Hist Gradient Boosting,Weekend,17.42316851083339
+AdaBoost,Off-peak,22.771163002679543
+AdaBoost,Peak,29.148456798924382
+AdaBoost,Weekday,25.28813825091835
+AdaBoost,Weekend,21.608845144294346
+PCA + Decision Tree,Off-peak,32.29865057527565
+PCA + Decision Tree,Peak,46.62996041328467
+PCA + Decision Tree,Weekday,37.13327779196301
+PCA + Decision Tree,Weekend,32.425377669394656
+STGCN,Off-peak,20.43893814086914
+STGCN,Peak,28.224157333374023
+STGCN,Weekday,23.209585189819336
+STGCN,Weekend,20.02669334411621

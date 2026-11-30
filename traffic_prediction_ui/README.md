@@ -34,10 +34,3 @@ A Streamlit prototype for the PEMS04 traffic-flow prediction project.
 
 Streamlit will open the dashboard in your browser.
 
-## Next integration steps
-1. Add the dataset and saved model artifacts.
-2. Implement dataset loading and timestamp/sensor selection.
-3. Reproduce the notebook's Random Forest feature construction exactly.
-4. Load the saved pipeline and validate UI predictions against notebook predictions.
-5. Add STGCN inference, ensuring the expected all-sensor tensor and adjacency matrix are reconstructed.
-6. Replace all demo charts/values with dataset-backed values.
